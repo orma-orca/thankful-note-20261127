@@ -26,7 +26,7 @@ const paragraphs = [
   ].join(' '),
   [
     'If the evening has been long, let this be a chair, nothing more.',
-    'If you have no such thing as long, let it be a door held open,',
+    'If long is not something that happens to you, let it be a door held open,',
     'and the one who held it already walking away, glad you came through.',
   ].join(' '),
   'Go on to the next one. I will be quiet now.',
